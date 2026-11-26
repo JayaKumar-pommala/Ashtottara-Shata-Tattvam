@@ -1,0 +1,52 @@
+{
+  "backend": "Moshier",
+  "swisseph_version": "2.10.03",
+  "AU_km": 149597870.7,
+  "diameters_km": [
+    1391400.0,
+    3474.8
+  ],
+  "samples_2027": 8760,
+  "equal_disc_crossings": 24,
+  "near108_equal_disc_crossings": 6,
+  "days_both_round108": 14,
+  "equality_shift_seconds": 706.4831525087357,
+  "annual_sun_min": {
+    "ratio": 105.7241479621436,
+    "utc": "2027-01-03T03:00:00+00:00"
+  },
+  "annual_sun_max": {
+    "ratio": 109.31470586499385,
+    "utc": "2027-07-05T05:00:00+00:00"
+  },
+  "annual_moon_min": {
+    "ratio": 102.82261519085509,
+    "utc": "2027-01-21T22:00:00+00:00"
+  },
+  "annual_moon_max": {
+    "ratio": 117.01504234012283,
+    "utc": "2027-01-07T08:00:00+00:00"
+  },
+  "April_sun_min": {
+    "ratio": 107.41360198669523,
+    "utc": "2027-04-01T00:00:00+00:00"
+  },
+  "April_sun_max": {
+    "ratio": 108.30849019859077,
+    "utc": "2027-04-30T23:00:00+00:00"
+  },
+  "April_moon_min": {
+    "ratio": 106.49254199991226,
+    "utc": "2027-04-14T01:00:00+00:00"
+  },
+  "April_moon_max": {
+    "ratio": 116.30315030340971,
+    "utc": "2027-04-27T21:00:00+00:00"
+  },
+  "lunar_start_ist": "2026-11-22T05:55:07+05:30",
+  "lunar_end_ist": "2026-12-19T15:58:13+05:30",
+  "lunar_duration_days": 27.418822101317346,
+  "lunar_min_hours": 5.288359321653843,
+  "lunar_max_hours": 6.785760808736086,
+  "lunar_average_hours": 6.093071578070521
+}
